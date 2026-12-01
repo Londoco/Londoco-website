@@ -508,3 +508,15 @@ footer .footer-tagline{color:#fff;font-weight:700;letter-spacing:.03em;text-tran
 .about h1{font-size:36px;text-transform:uppercase;margin-bottom:14px;color:var(--navy)}
 .about h2.about-subhead{font-size:20px;color:var(--navy);margin:34px 0 12px;font-weight:800;text-transform:none}
 @media(max-width:480px){.about h1{font-size:28px}}
+/* PASTE AT THE VERY BOTTOM OF assets/site.css (after the earlier blocks) */
+
+/* 1. FAQ links on the homepage: brighter blue, FAQ section only */
+#faq .about-intro p a:not(.btn){color:#1a6fd4;text-decoration-color:#1a6fd4}
+#faq .about-intro p a:not(.btn):hover{color:var(--accent);text-decoration-color:var(--accent)}
+
+/* 2. "Request a Quote" button inside a paragraph: no underline, stays white */
+.about .about-intro p a.btn{text-decoration:none;color:#fff}
+.about .about-intro p a.btn:hover{color:#fff}
+
+/* 3. Footer logo: keep its natural proportions (fixes the stretched, soft-looking logo) */
+footer .footer-logo{height:auto}
